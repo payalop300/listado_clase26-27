@@ -24,7 +24,7 @@ a {
 }
   
 a:hover {
-      color: rgb(125, 232, 140);
+      color: rgb(125, 232, 140); blue
 }
 
 /*Estilos exclusivos de la tabla*/
@@ -46,7 +46,7 @@ a:hover {
     padding: 10px;
     text-transform: uppercase;
     font-weight: 700;
-}
+} blue
 
 .tabla th{
     background: rgb(207, 243, 125);
@@ -115,8 +115,8 @@ footer {
     color: rosa;
 }
 
-#angeles{
-    background-color: blue;
+#Juan Francisco{
+    background-color: turquoise;
     color: white;
 }
 
